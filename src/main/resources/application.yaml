@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: springai_mcp
+  ai:
+    openai:
+      api-key: ${api-key}
+    mcp:
+      client:
+        enabled: true
+        stdio:
+          servers-configuration: classpath:mcpserverinit.json
